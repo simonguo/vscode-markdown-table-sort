@@ -41,7 +41,7 @@
     "@vscode/test-cli": "^0.0.3",
     "@vscode/test-electron": "^2.3.8",
     "conventional-changelog-cli": "^4.0.0",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "mocha": "^8.2.1",
     "tslint": "^5.8.0",
     "typescript": "^5.3.3"
